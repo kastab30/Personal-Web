@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Resources - Kastab Garai</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/madison.css" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/main.js"></script>
+</head>
+
+<body class="w-full min-h-screen bg-dark overflow-x-hidden text-white theme-madison">
+
+    <div class="absolute w-full h-screen bg-hero-glow z-0 pointer-events-none"></div>
+
+    <nav class="flex justify-between items-center py-6 px-[5%] w-full max-w-[1400px] mx-auto relative z-40">
+      <div class="font-serif italic font-bold text-3xl text-white">
+        <a href="index.html">Kastab Garai.</a>
+      </div>
+
+      <div class="flex items-center gap-3 sm:gap-4">
+        <a
+          href="cyberinitiative.html"
+          class="nav-pill px-5 py-2.5 rounded-full nav-link text-sm font-semibold hidden sm:inline-flex items-center"
+        >
+          Cyber Initiative
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/kastab"
+          target="_blank"
+          rel="noreferrer"
+          class="nav-pill w-10 h-10 rounded-full flex items-center justify-center"
+          aria-label="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin text-lg"></i>
+        </a>
+
+        <a
+          href="https://wa.me/+916297197002"
+          target="_blank"
+          rel="noreferrer"
+          class="nav-pill w-10 h-10 rounded-full flex items-center justify-center"
+          aria-label="WhatsApp"
+        >
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+        </a>
+
+        <a
+          href="mailto:founder@bug2build.in"
+          class="nav-pill w-10 h-10 rounded-full flex items-center justify-center"
+          aria-label="Email"
+        >
+          <i class="fa-solid fa-envelope text-lg"></i>
+        </a>
+      </div>
+    </nav>
+
+    <main class="relative z-10 w-full px-[5%] pt-10 md:pt-14 pb-20">
+
+        <div class="max-w-[1200px] mx-auto">
+          <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 w-full animate-on-scroll">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 shadow-sm mb-6">
+              <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-gray-300">Knowledge Base</span>
+            </div>
+            
+            <h1 class="font-oswald text-4xl sm:text-5xl md:text-6xl uppercase text-white mb-5 leading-[1.05] tracking-tight">
+              Exclusive <span class="text-accent">Resources</span>
+            </h1>
+            
+            <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto font-medium leading-relaxed px-2">
+              Explore and download my presentations covering technology, security, and growth—crafted for practical takeaways.
+            </p>
+          </div>
+
+          <div id="ppt-grid-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 w-full relative z-20 mx-auto">
+            
+            <div id="loading-state" class="col-span-full flex flex-col items-center justify-center text-gray-400 py-20 sm:py-24 glass-card rounded-[2rem] border border-white/10 border-dashed shadow-sm animate-on-scroll">
+              <div class="relative w-14 h-14 sm:w-16 sm:h-16 mb-5 sm:mb-6">
+                <i class="fa-solid fa-circle-notch fa-spin text-4xl sm:text-5xl text-white/20 absolute inset-0"></i>
+                <i class="fa-solid fa-file-powerpoint text-lg sm:text-xl text-accent absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></i>
+              </div>
+              <p class="font-semibold tracking-wide uppercase text-xs sm:text-sm">Fetching Presentations...</p>
+            </div>
+
+          </div>
+        </div>
+    </main>
+
+    <div id="fullscreen-viewer" class="fixed inset-0 z-[100] bg-dark/95 backdrop-blur-xl hidden flex-col transition-all duration-300 opacity-0">
+        
+        <div class="flex justify-between items-center px-4 sm:px-6 py-3 sm:py-4 border-b border-white/10 bg-black/40">
+            <div class="flex items-center gap-3 sm:gap-4">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-gradient-to-br from-accent to-orange-500 flex items-center justify-center text-dark shadow-lg">
+                    <i class="fa-solid fa-file-powerpoint text-sm sm:text-base"></i>
+                </div>
+                <div>
+                    <h3 class="font-oswald tracking-widest uppercase text-sm sm:text-base text-white leading-tight">Presentation Preview</h3>
+                    <p class="text-slate-400 text-[10px] sm:text-xs font-medium">Secure Viewer</p>
+                </div>
+            </div>
+            
+            <button id="close-viewer-btn" class="group relative text-slate-400 hover:text-white bg-white/10 hover:bg-red-500 transition-all duration-300 w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center overflow-hidden">
+                <i class="fa-solid fa-xmark text-lg sm:text-xl relative z-10"></i>
+            </button>
+        </div>
+        
+        <div class="flex-grow w-full h-full p-0 sm:p-4 md:p-6 relative flex justify-center items-center overflow-hidden">            <div class="absolute flex flex-col items-center justify-center text-slate-500 z-0">
+                <i class="fa-solid fa-circle-notch fa-spin text-3xl sm:text-4xl text-accent/50 mb-3 sm:mb-4"></i>
+                <p class="font-medium tracking-widest uppercase text-[10px] sm:text-xs">Loading Document...</p>
+            </div>
+            
+            <iframe id="ppt-iframe"
+class="w-full h-full max-w-full sm:max-w-[1400px] rounded-none sm:rounded-2xl bg-white shadow-2xl relative z-10 border border-white/10"
+frameborder="0"></iframe>
+        </div>
+        
+    </div>
+
+    <script src="assets/js/ppt.js"></script>
+</body>
+</html>
