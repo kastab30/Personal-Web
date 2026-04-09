@@ -42,5 +42,20 @@
     "downloadLink": "assets/files/AIGuru.pdf",
     "downloadFileName": "BugBounty & Responsible Disclosure.pdf",
     "viewerLink": "assets/files/AIGuru.pdf"
+  },
+
+  {
+    "id": 4,
+    "category": "Think Like a Hacker: ",
+    "titleStart": "The Psychology of  ",
+    "titleHighlight": "Cyber ",
+    "titleEnd": "Attacks",
+    "description": "Basic of Cyber Security including usefull tools,courses-certifications and carrier guidance.",
+    "thumbnail": "assets/thumbnails/CGC-University.jpg",
+    "format": ".PDF",
+    "size": "8 MB",
+    "downloadLink": "assets/files/CGC-University.pdf",
+    "downloadFileName": "Think Like a Hacker: The Psychology of Cyber Attacks.pdf",
+    "viewerLink": "assets/files/CGC-University.pdf"
   }
 ]
